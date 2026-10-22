@@ -17,6 +17,8 @@ st.set_page_config(page_title="Skin Lesion Classifier", page_icon="🔬", layout
 @st.cache_resource(show_spinner="Loading model...")
 def load_model():
     from tensorflow import keras
+import utils.transport
+import utils.session
     return keras.models.load_model(MODEL_PATH), load_stats()
 
 
